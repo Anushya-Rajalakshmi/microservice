@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ExternalStorageConfigurationManager" enabled="true" />
+  <component name="MavenProjectsManager">
+    <option name="originalFiles">
+      <list>
+        <option value="$PROJECT_DIR$/Ekart_Cart/Ekart_Cart/pom.xml" />
+        <option value="$PROJECT_DIR$/Ekart_User/Ekart_User/pom.xml" />
+        <option value="$PROJECT_DIR$/Ekart_Order/Ekart_Order/pom.xml" />
+        <option value="$PROJECT_DIR$/Ekart_Product/Ekart_Product/pom.xml" />
+        <option value="$PROJECT_DIR$/Ekart_Eureka_Server/pom.xml" />
+        <option value="$PROJECT_DIR$/Ekart_API_gateway/pom.xml" />
+      </list>
+    </option>
+  </component>
+  <component name="ProjectRootManager" version="2" languageLevel="JDK_17" default="true" project-jdk-name="ms-17" project-jdk-type="JavaSDK">
+    <output url="file://$PROJECT_DIR$/out" />
+  </component>
+</project>

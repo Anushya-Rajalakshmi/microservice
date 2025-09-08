@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="microservice-api_User" />
+        <module name="microservice-api" />
+        <module name="microservice-api_Product" />
+        <module name="Ekart_API_gateway" />
+        <module name="FullProjectEureka" />
+        <module name="FullProjectApi" />
+        <module name="Common_Security" />
+        <module name="Ekart_API_gateway (1)" />
+      </profile>
+      <profile name="Annotation profile for Ekart_Eureka_Server" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <processorPath useClasspath="false">
+          <entry name="$MAVEN_REPOSITORY$/org/projectlombok/lombok/1.18.38/lombok-1.18.38.jar" />
+        </processorPath>
+        <module name="Eureka1_EurekaServer" />
+        <module name="Ekart_Eureka_Server" />
+        <module name="Ekart_Eureka_Server (1)" />
+        <module name="FullProjectFoodApp" />
+        <module name="FullProjectDIneIn" />
+        <module name="Eureka1_Eureka_Client" />
+        <module name="FullProjectUsers" />
+      </profile>
+      <profile name="Annotation profile for Ekart_User" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <processorPath useClasspath="false">
+          <entry name="$MAVEN_REPOSITORY$/org/projectlombok/lombok/1.18.36/lombok-1.18.36.jar" />
+        </processorPath>
+        <module name="Ekart_Order (1)" />
+        <module name="Ekart_User (1)" />
+        <module name="Ekart_Order" />
+        <module name="Ekart_Product (1)" />
+        <module name="Ekart_Cart (1)" />
+        <module name="Ekart_Product" />
+        <module name="Ekart_Cart" />
+        <module name="Ekart_User" />
+      </profile>
+    </annotationProcessing>
+  </component>
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="Common_Security" options="-parameters" />
+      <module name="Ekart_API_gateway" options="-parameters" />
+      <module name="Ekart_API_gateway (1)" options="-parameters" />
+      <module name="Ekart_Cart" options="-parameters" />
+      <module name="Ekart_Cart (1)" options="-parameters" />
+      <module name="Ekart_Eureka_Server" options="-parameters" />
+      <module name="Ekart_Eureka_Server (1)" options="-parameters" />
+      <module name="Ekart_Order" options="-parameters" />
+      <module name="Ekart_Order (1)" options="-parameters" />
+      <module name="Ekart_Product" options="-parameters" />
+      <module name="Ekart_Product (1)" options="-parameters" />
+      <module name="Ekart_User" options="-parameters" />
+      <module name="Ekart_User (1)" options="-parameters" />
+      <module name="Eureka1_EurekaServer" options="-parameters" />
+      <module name="Eureka1_Eureka_Client" options="-parameters" />
+      <module name="FullProjectApi" options="-parameters" />
+      <module name="FullProjectDIneIn" options="-parameters" />
+      <module name="FullProjectEureka" options="-parameters" />
+      <module name="FullProjectFoodApp" options="-parameters" />
+      <module name="FullProjectUsers" options="-parameters" />
+      <module name="microservice-api" options="-parameters" />
+      <module name="microservice-api_Product" options="-parameters" />
+      <module name="microservice-api_User" options="-parameters" />
+    </option>
+  </component>
+</project>

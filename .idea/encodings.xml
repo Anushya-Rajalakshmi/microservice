@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="Encoding">
+    <file url="file://$PROJECT_DIR$/EKART/Ekart_API_gateway/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/EKART/Ekart_Cart/Ekart_Cart/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/EKART/Ekart_Eureka_Server/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/EKART/Ekart_Order/Ekart_Order/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/EKART/Ekart_Product/Ekart_Product/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/EKART/Ekart_User/Ekart_User/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Eureks/Eureka1_EurekaServer/Eureka1_EurekaServer/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Eureks/Eureka1_Eureka_Client/Eureka1_Eureka_Client/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Hotel/FullProjectApi/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Hotel/FullProjectDIneIn/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Hotel/FullProjectEureka/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Hotel/FullProjectFoodApp/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Hotel/FullProjectUsers/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Microservice-security/Common_Security/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Microservice-security/Ekart_API_gateway/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Microservice-security/Ekart_Cart/Ekart_Cart/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Microservice-security/Ekart_Eureka_Server/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Microservice-security/Ekart_Order/Ekart_Order/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Microservice-security/Ekart_Product/Ekart_Product/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Microservice-security/Ekart_User/Ekart_User/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/microservicesss/microservice-api/microservice-api/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/microservicesss/microservice-api_Product/microservice-api_Product/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/microservicesss/microservice-api_User/microservice-api_User/src/main/java" charset="UTF-8" />
+  </component>
+</project>

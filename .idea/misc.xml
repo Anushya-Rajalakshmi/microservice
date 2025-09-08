@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ExternalStorageConfigurationManager" enabled="true" />
+  <component name="MavenProjectsManager">
+    <option name="originalFiles">
+      <list>
+        <option value="$PROJECT_DIR$/EKART/Ekart_Cart/Ekart_Cart/pom.xml" />
+        <option value="$PROJECT_DIR$/EKART/Ekart_User/Ekart_User/pom.xml" />
+        <option value="$PROJECT_DIR$/EKART/Ekart_Order/Ekart_Order/pom.xml" />
+        <option value="$PROJECT_DIR$/EKART/Ekart_Product/Ekart_Product/pom.xml" />
+        <option value="$PROJECT_DIR$/EKART/Ekart_API_gateway/pom.xml" />
+        <option value="$PROJECT_DIR$/EKART/Ekart_Eureka_Server/pom.xml" />
+        <option value="$PROJECT_DIR$/Hotel/FullProjectApi/pom.xml" />
+        <option value="$PROJECT_DIR$/Hotel/FullProjectUsers/pom.xml" />
+        <option value="$PROJECT_DIR$/Hotel/FullProjectDIneIn/pom.xml" />
+        <option value="$PROJECT_DIR$/Hotel/FullProjectEureka/pom.xml" />
+        <option value="$PROJECT_DIR$/Hotel/FullProjectFoodApp/pom.xml" />
+        <option value="$PROJECT_DIR$/Eureks/Eureka1_EurekaServer/Eureka1_EurekaServer/pom.xml" />
+        <option value="$PROJECT_DIR$/Eureks/Eureka1_Eureka_Client/Eureka1_Eureka_Client/pom.xml" />
+        <option value="$PROJECT_DIR$/microservicesss/microservice-api/microservice-api/pom.xml" />
+        <option value="$PROJECT_DIR$/microservicesss/microservice-api_User/microservice-api_User/pom.xml" />
+        <option value="$PROJECT_DIR$/microservicesss/microservice-api_Product/microservice-api_Product/pom.xml" />
+        <option value="$PROJECT_DIR$/Microservice-security/Ekart_Cart/Ekart_Cart/pom.xml" />
+        <option value="$PROJECT_DIR$/Microservice-security/Ekart_User/Ekart_User/pom.xml" />
+        <option value="$PROJECT_DIR$/Microservice-security/Ekart_Order/Ekart_Order/pom.xml" />
+        <option value="$PROJECT_DIR$/Microservice-security/Ekart_Product/Ekart_Product/pom.xml" />
+        <option value="$PROJECT_DIR$/Microservice-security/Common_Security/pom.xml" />
+        <option value="$PROJECT_DIR$/Microservice-security/Ekart_API_gateway/pom.xml" />
+        <option value="$PROJECT_DIR$/Microservice-security/Ekart_Eureka_Server/pom.xml" />
+      </list>
+    </option>
+  </component>
+  <component name="ProjectRootManager" version="2" languageLevel="JDK_17" default="true" project-jdk-name="ms-17" project-jdk-type="JavaSDK">
+    <output url="file://$PROJECT_DIR$/out" />
+  </component>
+</project>
